@@ -1,0 +1,43 @@
+{
+  "name": "kaoyan-daka",
+  "private": true,
+  "version": "1.4.0",
+  "description": "一战上岸 · 考研打卡：倒计时、专注计时、学习日历与多专业历年真题 PWA",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "lint": "oxlint",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "qa": "node scripts/qa.mjs",
+    "qa:extra": "node scripts/qa-extra.mjs",
+    "qa:majors": "node scripts/qa-majors.mjs",
+    "qa:practice": "node scripts/qa-practice.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ma-shan-zheng": "^5.3.2",
+    "fflate": "^0.8.4",
+    "idb": "^8.0.4",
+    "katex": "^0.19.1",
+    "lucide-react": "^1.96.0",
+    "pdfjs-dist": "^6.5.438",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-markdown": "^10.1.0",
+    "react-router-dom": "^7.18.8",
+    "rehype-katex": "^7.0.1",
+    "rehype-raw": "^7.0.0",
+    "remark-breaks": "^4.0.0",
+    "remark-math": "^6.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.98.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "~7.1.2",
+    "vite": "^8.4.5"
+  }
+}

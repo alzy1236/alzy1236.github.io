@@ -1,0 +1,200 @@
+.lock-screen {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100dvh;
+  padding: 28px 20px;
+  overflow: hidden;
+  color: var(--ink);
+  background:
+    radial-gradient(circle at 12% 12%, rgba(115, 100, 179, 0.42), transparent 34%),
+    radial-gradient(circle at 88% 86%, rgba(224, 104, 74, 0.2), transparent 38%),
+    #141126;
+}
+
+.lock-glow {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 999px;
+  filter: blur(10px);
+}
+
+.lock-glow-one {
+  top: -140px;
+  right: -140px;
+  width: 360px;
+  height: 360px;
+  background: rgba(120, 106, 197, 0.24);
+}
+
+.lock-glow-two {
+  bottom: -160px;
+  left: -120px;
+  width: 330px;
+  height: 330px;
+  background: rgba(224, 104, 74, 0.11);
+}
+
+.lock-card {
+  position: relative;
+  z-index: 1;
+  width: min(100%, 400px);
+  padding: 28px 24px 24px;
+  background:
+    linear-gradient(160deg, rgba(255, 255, 255, 0.32), transparent 44%),
+    var(--card);
+  border: 1px solid rgba(255, 255, 255, 0.65);
+  border-radius: 28px;
+  box-shadow: 0 28px 80px rgba(7, 5, 22, 0.45);
+}
+
+.lock-brand {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.lock-eyebrow {
+  color: var(--gold);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+}
+
+.lock-mark {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  color: var(--red);
+  background: rgba(224, 104, 74, 0.09);
+  border: 1px solid rgba(224, 104, 74, 0.18);
+  border-radius: 14px;
+  font-family: var(--brush);
+  font-size: 25px;
+  line-height: 1;
+  transform: rotate(4deg);
+}
+
+.lock-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 28px;
+  color: var(--ink-soft);
+  font-size: 11px;
+  letter-spacing: 0.08em;
+}
+
+.lock-card h1 {
+  margin-top: 8px;
+  color: var(--ink);
+  font-family: var(--serif);
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.25;
+}
+
+.lock-sub {
+  margin-top: 10px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+.lock-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.lock-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: var(--ink-soft);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.lock-input-wrap {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  min-height: 50px;
+  padding: 0 12px 0 14px;
+  color: var(--ink-faint);
+  background: #fffdfb;
+  border: 1px solid var(--line-strong);
+  border-radius: 15px;
+  transition:
+    border-color 0.18s ease,
+    box-shadow 0.18s ease;
+}
+
+.lock-input-wrap:focus-within {
+  border-color: rgba(78, 70, 160, 0.6);
+  box-shadow: 0 0 0 3px rgba(78, 70, 160, 0.1);
+}
+
+.lock-input-wrap input {
+  flex: 1;
+  min-width: 0;
+  height: 46px;
+  padding: 0;
+  color: var(--ink);
+  background: transparent;
+  border: none;
+  outline: none;
+  font: inherit;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.lock-input-wrap input::placeholder {
+  color: var(--ink-faint);
+  font-weight: 400;
+}
+
+.lock-visibility {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  padding: 0;
+  color: var(--ink-faint);
+  background: transparent;
+  border: none;
+  border-radius: 9px;
+}
+
+.lock-visibility:hover,
+.lock-visibility:focus-visible {
+  color: var(--ink);
+  background: rgba(36, 31, 63, 0.06);
+  outline: none;
+}
+
+.lock-error {
+  margin-top: -3px;
+  color: var(--red);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.lock-submit {
+  min-height: 48px;
+  margin-top: 2px;
+  border-radius: 15px;
+}
+
+.lock-note {
+  margin-top: 16px;
+  color: var(--ink-faint);
+  font-size: 10px;
+  line-height: 1.65;
+  text-align: center;
+}

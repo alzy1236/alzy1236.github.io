@@ -1,0 +1,2674 @@
+{
+ "share": {
+  "title": "2027 考研资料合集【持续更新】",
+  "url": "https://pan.quark.cn/s/52693608446a",
+  "pwdId": "52693608446a"
+ },
+ "papers": [
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2025,
+   "title": "2025 年考研英语二真题及答案",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/english2/2025.pdf",
+   "id": "quark-english2-2025",
+   "parts": [
+    {
+     "fid": "b0736c85b5464416bb7cd665eaf2b910",
+     "token": "2873eea2703e46205e0992fd2c5e16e4",
+     "name": "2025考研英语二真题及答案【完整版】.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2024,
+   "title": "2024 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2024.pdf",
+   "id": "quark-english2-2024",
+   "parts": [
+    {
+     "fid": "a28ba8487aad40f69966a7a9d779545a",
+     "token": "03c061aa08370810534552792af904ab",
+     "name": "2024年英语二真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2023,
+   "title": "2023 年考研英语二真题",
+   "description": "全国硕士研究生招生考试英语（二）试题（试题卷）",
+   "kind": "pdf",
+   "file": "/papers/english2/2023.pdf",
+   "id": "quark-english2-2023",
+   "parts": [
+    {
+     "fid": "013a133f4c79404a9cf00c1ddae7df92",
+     "token": "eeb4529154cc4ca561c8b2640b8895ea",
+     "name": "2023年考研英语二真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2022,
+   "title": "2022 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2022.pdf",
+   "id": "quark-english2-2022",
+   "parts": [
+    {
+     "fid": "55d7e5098e4e424284be18afab108171",
+     "token": "9082b86fa0899e1f08136ffe93ca5eff",
+     "name": "2022 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2021,
+   "title": "2021 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2021.pdf",
+   "id": "quark-english2-2021",
+   "parts": [
+    {
+     "fid": "52b351993aa3406b8f43ebfeb396dd13",
+     "token": "f50857e8a635f75a327140ccff89b7b1",
+     "name": "2021 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2020,
+   "title": "2020 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2020.pdf",
+   "id": "quark-english2-2020",
+   "parts": [
+    {
+     "fid": "51e9b436f5d34b9f849950be69367450",
+     "token": "c70dd4aeae6a22de4384dce46d623f8c",
+     "name": "2020 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2019,
+   "title": "2019 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2019.pdf",
+   "id": "quark-english2-2019",
+   "parts": [
+    {
+     "fid": "77db2ff6c9d249a48a5e62213d605031",
+     "token": "95fcfd81d161493c94dd3f38b13afdcf",
+     "name": "2019 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2018,
+   "title": "2018 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2018.pdf",
+   "id": "quark-english2-2018",
+   "parts": [
+    {
+     "fid": "d9329c1b05694919a19f43f25cfd9c1f",
+     "token": "677cecb33e8a9ee3b000c0e8dce4aaeb",
+     "name": "2018 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2017,
+   "title": "2017 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2017.pdf",
+   "id": "quark-english2-2017",
+   "parts": [
+    {
+     "fid": "5fbeb4d499914122a6531c5a2fa12213",
+     "token": "5d31d75bf28ac554176746130e5d107b",
+     "name": "2017 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "英语二",
+   "subjectKey": "english2",
+   "year": 2016,
+   "title": "2016 年考研英语二真题及答案解析",
+   "description": "全国硕士研究生招生考试英语（二）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/english2/2016.pdf",
+   "id": "quark-english2-2016",
+   "parts": [
+    {
+     "fid": "e8630b1be61d49b5ac3cc3165581a8fa",
+     "token": "f763c6d58107ee6cc8b9fa2c6eb3fdca",
+     "name": "2016 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2025,
+   "title": "2025 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2025.pdf",
+   "id": "quark-math3-2025",
+   "parts": [
+    {
+     "fid": "7128ec577a114649bfb358d4c557cb49",
+     "token": "cd15890daab8bf07da0b1b8c35b603e3",
+     "name": "2025考研数学（三）真题及答案解析【启航版】.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2024,
+   "title": "2024 年考研数学三真题及答案",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/math3/2024.pdf",
+   "id": "quark-math3-2024",
+   "parts": [
+    {
+     "name": "2024年数学（三）真题及参考答案.pdf",
+     "fid": "2e828fcb0a754fa88615009d71dadf83",
+     "token": "603ada1b7e5c0da8af56d1abd0f150e8",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2023,
+   "title": "2023 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2023.pdf",
+   "id": "quark-math3-2023",
+   "parts": [
+    {
+     "fid": "131a849bd89a4c1db4b911fceca4d350",
+     "token": "6cb85a77cd1cb387b8ccd2923cbdf466",
+     "name": "2023年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2022,
+   "title": "2022 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2022.pdf",
+   "id": "quark-math3-2022",
+   "parts": [
+    {
+     "fid": "e5f0ee28b67a4d68bf2c89fa04f53760",
+     "token": "3d22483267dd8f93f94502c695933f62",
+     "name": "2022年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2021,
+   "title": "2021 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2021.pdf",
+   "id": "quark-math3-2021",
+   "parts": [
+    {
+     "fid": "af0699a30c32474096f117d2488ff943",
+     "token": "be141156ee497e94b62a6e6c6545d703",
+     "name": "2021年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2020,
+   "title": "2020 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2020.pdf",
+   "id": "quark-math3-2020",
+   "parts": [
+    {
+     "fid": "ec586d22c4844f59bb5b0b9615df9a3a",
+     "token": "6421f092c2119dc0c5417f89a12c071f",
+     "name": "2020年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2019,
+   "title": "2019 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2019.pdf",
+   "id": "quark-math3-2019",
+   "parts": [
+    {
+     "fid": "369fbdba02134a9f809e38a0b57d01b0",
+     "token": "fc19c27f069ca9ffac7d0b6bbe9f5f39",
+     "name": "2019年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2018,
+   "title": "2018 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2018.pdf",
+   "id": "quark-math3-2018",
+   "parts": [
+    {
+     "fid": "d34b232e154749eaa9138bcacab6e5ca",
+     "token": "d536eac13e472742249f7bb9859f6d0f",
+     "name": "2018年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2017,
+   "title": "2017 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2017.pdf",
+   "id": "quark-math3-2017",
+   "parts": [
+    {
+     "fid": "372d8628a8b7440490ce12d005aabc13",
+     "token": "14874fa2a64b165882c8094a0aa00184",
+     "name": "2017年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "数学三",
+   "subjectKey": "math3",
+   "year": 2016,
+   "title": "2016 年考研数学三真题及答案解析",
+   "description": "全国硕士研究生招生考试数学（三）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/math3/2016.pdf",
+   "id": "quark-math3-2016",
+   "parts": [
+    {
+     "fid": "6e4f40938e3244ebbbdb50d745382f09",
+     "token": "151fe91ed1fed9c08767bba6fe3d6790",
+     "name": "2016年考研数学三真题及解析 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2024,
+   "title": "2024 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2024.pdf",
+   "id": "quark-japanese203-2024",
+   "parts": [
+    {
+     "fid": "b15adee9a6164f399091c9a8923066b3",
+     "token": "c4e477da3717676af861b448c69f3d7a",
+     "name": "2024考研日语203历年真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "41bb9b8221d0494aaa2f7cf8d1aeece7",
+     "token": "e738d0252d211863d8a04b754f0a3700",
+     "name": "2024考研日语203历年真题答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2023,
+   "title": "2023 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2023.pdf",
+   "id": "quark-japanese203-2023",
+   "parts": [
+    {
+     "fid": "d0c4690136cc4ff2b5a322257f7d2f80",
+     "token": "fabde84627b72adb161c9d545da8b283",
+     "name": "2023考研日语203真题+答案+作文（OCR）P15.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2022,
+   "title": "2022 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2022.pdf",
+   "id": "quark-japanese203-2022",
+   "parts": [
+    {
+     "fid": "2cd45f29287a4433879c97065ae06efa",
+     "token": "47958ac857508202df89d8e1b43a01b7",
+     "name": "2022考研日语203真题+答案+作文（OCR）P15.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2021,
+   "title": "2021 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2021.pdf",
+   "id": "quark-japanese203-2021",
+   "parts": [
+    {
+     "fid": "3dad9475a2a3493d9512c70a5566544e",
+     "token": "bf7fe8b85692f46e31399df035aa59cc",
+     "name": "2021考研日语203真题+答案+作文（OCR）P15.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2020,
+   "title": "2020 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2020.pdf",
+   "id": "quark-japanese203-2020",
+   "parts": [
+    {
+     "fid": "50549c5a96114976951d515cbf3688a3",
+     "token": "80cbc5b764b3be373de526732349ed9c",
+     "name": "2020考研日语203真题+答案+作文（OCR）P15.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2019,
+   "title": "2019 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2019.pdf",
+   "id": "quark-japanese203-2019",
+   "parts": [
+    {
+     "fid": "dd9b0c674a3e4ad7a2925097c5f0725d",
+     "token": "34b88cd2e9b2886fa6aae0ae94bc583e",
+     "name": "2019考研日语203真题+答案+作文（OCR）P14.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2018,
+   "title": "2018 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2018.pdf",
+   "id": "quark-japanese203-2018",
+   "parts": [
+    {
+     "fid": "0d7dd31fd09a4539a78f92ebdba6e519",
+     "token": "dc7a0dc8a01f5ccf1ce1930b77e41a56",
+     "name": "2018考研日语203真题+答案+作文（OCR）P14.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2017,
+   "title": "2017 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2017.pdf",
+   "id": "quark-japanese203-2017",
+   "parts": [
+    {
+     "fid": "722b956435824dc199abcd589c762270",
+     "token": "8c0d51830707373235c42fcbbcd68f83",
+     "name": "2017考研日语203真题+答案+作文（OCR）P14.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2016,
+   "title": "2016 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2016.pdf",
+   "id": "quark-japanese203-2016",
+   "parts": [
+    {
+     "fid": "4e98a45c33044d81b6180687ad48f563",
+     "token": "f10f199ec8bd7619f578ec5e57f9cdcb",
+     "name": "2016考研日语203真题+答案+作文（OCR）P14.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "日语203",
+   "subjectKey": "japanese203",
+   "year": 2015,
+   "title": "2015 年考研日语203真题及答案",
+   "description": "全国硕士研究生招生考试日语（203）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/japanese203/2015.pdf",
+   "id": "quark-japanese203-2015",
+   "parts": [
+    {
+     "fid": "a1ab8c207ab241918f1a5e021503f242",
+     "token": "130946454b5fc0aaada674bc46177191",
+     "name": "2015考研日语203真题+答案+作文（OCR）P15.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2025,
+   "title": "2025 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2025.pdf",
+   "id": "quark-economics396-2025",
+   "parts": [
+    {
+     "fid": "4e5db4624d5b49018ae16df43572f16d",
+     "token": "14fc5a4e9431c0d2422e921f0d53a853",
+     "name": "2025年396经济类联考真题试题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2024,
+   "title": "2024 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2024.pdf",
+   "id": "quark-economics396-2024",
+   "parts": [
+    {
+     "fid": "4ad100d4d89b4771ae62e50c2f88963c",
+     "token": "f72df49c2cacbdc3f1b9c87e8c1ce117",
+     "name": "2024年396经济类联考真题试题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2023,
+   "title": "2023 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2023.pdf",
+   "id": "quark-economics396-2023",
+   "parts": [
+    {
+     "fid": "feabf0903f934f9b9dad8bfbddbf3606",
+     "token": "dee17c7b3609da38021572fc8f276281",
+     "name": "2023年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "5d5ca9c2ce3949e28d93560d70183302",
+     "token": "95bfd00fbbbdb57d7ea576613e769531",
+     "name": "2023年396经济类联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2022,
+   "title": "2022 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2022.pdf",
+   "id": "quark-economics396-2022",
+   "parts": [
+    {
+     "fid": "b191a2d717714986b1b1de4cb6687635",
+     "token": "29020bd8066211b0a641569a1c76cbf2",
+     "name": "2022年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "c7084276e2eb4cb29ec5c9af5273a5b7",
+     "token": "35548090780ca642930159de769b5a8a",
+     "name": "2022年396经济联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2021,
+   "title": "2021 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2021.pdf",
+   "id": "quark-economics396-2021",
+   "parts": [
+    {
+     "fid": "8de4bad387df475d80f552c193936f5d",
+     "token": "0c095f7f8dacbbbb9ee191f8b334b816",
+     "name": "2021年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "c29f2c5f8287421ebdf50571c4bc3e69",
+     "token": "37552ef77db213f20e4b0d1f8b742620",
+     "name": "2021年396经济联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2020,
+   "title": "2020 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2020.pdf",
+   "id": "quark-economics396-2020",
+   "parts": [
+    {
+     "fid": "6b9a969246464ae3a41fe7180f112902",
+     "token": "c7295a73e3c1728904fc1533ffd68971",
+     "name": "2020年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "9a3ebd9a64ab47be8b7787fe285c3017",
+     "token": "4ccc0e17181732d715ffa29506d2eedc",
+     "name": "2020年396经济联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2019,
+   "title": "2019 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2019.pdf",
+   "id": "quark-economics396-2019",
+   "parts": [
+    {
+     "fid": "6eb34b425f3c4f069b7329ed160e5673",
+     "token": "c37609e66825f9df22848c37a11bd50d",
+     "name": "2019年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "2da3dfd615d344aaada4b8e62dc89a82",
+     "token": "e67c934fc241b69eb0ce76cdcd55862a",
+     "name": "2019年396经济联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2018,
+   "title": "2018 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2018.pdf",
+   "id": "quark-economics396-2018",
+   "parts": [
+    {
+     "fid": "f9213d9658174edfaeee8495a003ce00",
+     "token": "235be344c52a73581f2b22e85e17c1e5",
+     "name": "2018年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "b1f0d09980ab4b1bbfe983c3b94defa5",
+     "token": "4745fc6fada66b0a215484b3a0818bc0",
+     "name": "2018年396经济联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2017,
+   "title": "2017 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2017.pdf",
+   "id": "quark-economics396-2017",
+   "parts": [
+    {
+     "fid": "e58ac64e84804fa0990dd53888aaabc6",
+     "token": "26fe49c684afb3f7ae9860d29b6e3b57",
+     "name": "2017年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "f69750ba26614353bc7f16e0cb4808d0",
+     "token": "30a334bfe23c402e3ec699d0add5bca1",
+     "name": "2017年396经济联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "经济类396",
+   "subjectKey": "economics396",
+   "year": 2016,
+   "title": "2016 年经济类联考396真题及答案解析",
+   "description": "全国硕士研究生招生考试经济类联考综合能力（396）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/economics396/2016.pdf",
+   "id": "quark-economics396-2016",
+   "parts": [
+    {
+     "fid": "8beeb7ebb7524ec39b27db17532118da",
+     "token": "b30e2839dffdd50acc784f72ad45e4c6",
+     "name": "2016年396经济联考综合能力真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "ae9daf1058fd44c59b22bbf32bd1d326",
+     "token": "d006d1cdfda29c09143ed2ba0165e50e",
+     "name": "2016年396经济联考综合能力真题解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2025,
+   "title": "2025 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2025-basis.pdf",
+   "id": "quark-law-legal-2025-basis",
+   "parts": [
+    {
+     "fid": "b3f1d0e12df442baa58c98ddcb8dd496",
+     "token": "759665e96c76029dfb3e9ed4d416e6fd",
+     "name": "2025年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2025,
+   "title": "2025 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2025-comprehensive.pdf",
+   "id": "quark-law-legal-2025-comprehensive",
+   "parts": [
+    {
+     "fid": "885c394da34b4cc7936e98cfac3a01b2",
+     "token": "0e0da1fb7bc683536de803d7fcac18ce",
+     "name": "2025年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2024,
+   "title": "2024 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2024-basis.pdf",
+   "id": "quark-law-legal-2024-basis",
+   "parts": [
+    {
+     "fid": "a33f490582ea476ba6773e397bd8be04",
+     "token": "a82d2a776af34ea463d8f3e13d65a674",
+     "name": "2024年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2024,
+   "title": "2024 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2024-comprehensive.pdf",
+   "id": "quark-law-legal-2024-comprehensive",
+   "parts": [
+    {
+     "fid": "06eaea1772274f828c83ddcd83d6d8e2",
+     "token": "7fad5c4702c31ab5f545f65792adf138",
+     "name": "2024年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2023,
+   "title": "2023 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2023-basis.pdf",
+   "id": "quark-law-legal-2023-basis",
+   "parts": [
+    {
+     "fid": "0a2174e697234b4ea011fb381fa310be",
+     "token": "f9ccd6cf6201c31d5a67f226824a33a7",
+     "name": "2023年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2023,
+   "title": "2023 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2023-comprehensive.pdf",
+   "id": "quark-law-legal-2023-comprehensive",
+   "parts": [
+    {
+     "fid": "e0a29d5930464de2b85eab3da21620f8",
+     "token": "77b637aa534eb49de2cf5d16ae8eecad",
+     "name": "2023年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2022,
+   "title": "2022 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2022-basis.pdf",
+   "id": "quark-law-legal-2022-basis",
+   "parts": [
+    {
+     "fid": "f66b61048041493eb4b76e334664cb79",
+     "token": "0dcd257c614757bb4fa87c07b4cdd15f",
+     "name": "2022年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2022,
+   "title": "2022 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2022-comprehensive.pdf",
+   "id": "quark-law-legal-2022-comprehensive",
+   "parts": [
+    {
+     "fid": "1b9b7aded63844459bc66da06e5a213e",
+     "token": "f1d907deb2596131ebef1a85c4c03724",
+     "name": "2022年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2021,
+   "title": "2021 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2021-basis.pdf",
+   "id": "quark-law-legal-2021-basis",
+   "parts": [
+    {
+     "fid": "9f605d6db1fc4c91a700e54d3be2dee6",
+     "token": "9d1a9850c2f50b654625d7d2ca3182b8",
+     "name": "2021年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2021,
+   "title": "2021 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2021-comprehensive.pdf",
+   "id": "quark-law-legal-2021-comprehensive",
+   "parts": [
+    {
+     "fid": "2290ec64c596434984fc3b039091ed5d",
+     "token": "b0abd42c7795e6650b8bbc7f71a18c00",
+     "name": "2021年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2020,
+   "title": "2020 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2020-basis.pdf",
+   "id": "quark-law-legal-2020-basis",
+   "parts": [
+    {
+     "fid": "972d3f1e7a4f487f900e31c0144a10ad",
+     "token": "3cb0877e50c750f5b4b88df3b32476d1",
+     "name": "2020年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2020,
+   "title": "2020 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2020-comprehensive.pdf",
+   "id": "quark-law-legal-2020-comprehensive",
+   "parts": [
+    {
+     "fid": "327941df8e1445d9bc2a9e25c40c1dbd",
+     "token": "1c4a32e8f62ec61f3114d8273ac7302b",
+     "name": "2020年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2019,
+   "title": "2019 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2019-basis.pdf",
+   "id": "quark-law-legal-2019-basis",
+   "parts": [
+    {
+     "fid": "e0609a7621cb4015a4804a3f17a75c29",
+     "token": "ed40012af607e488fbb2ac31563c0ee9",
+     "name": "2019年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2019,
+   "title": "2019 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2019-comprehensive.pdf",
+   "id": "quark-law-legal-2019-comprehensive",
+   "parts": [
+    {
+     "fid": "3bf740ce40bf4a59818b2878779d47bd",
+     "token": "1d96e2ca35b43a6b47d204cb1c4cc2fd",
+     "name": "2019年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2018,
+   "title": "2018 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2018-basis.pdf",
+   "id": "quark-law-legal-2018-basis",
+   "parts": [
+    {
+     "fid": "4d19ec54b0c64c8db975088e01ba0b72",
+     "token": "4febce704cd03fa847a51405aac12d43",
+     "name": "2018年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2018,
+   "title": "2018 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2018-comprehensive.pdf",
+   "id": "quark-law-legal-2018-comprehensive",
+   "parts": [
+    {
+     "fid": "1e5ff04b420b43498a60366e48764445",
+     "token": "cd61f96a7cab5752b53afd0b68613838",
+     "name": "2018年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2017,
+   "title": "2017 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2017-basis.pdf",
+   "id": "quark-law-legal-2017-basis",
+   "parts": [
+    {
+     "fid": "644ddd2d222f4ee48ac4d4eab9420a70",
+     "token": "32534a4879c8b97e26d95452364ecd30",
+     "name": "2017年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2017,
+   "title": "2017 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2017-comprehensive.pdf",
+   "id": "quark-law-legal-2017-comprehensive",
+   "parts": [
+    {
+     "fid": "4f6a931768a94c37b853956a9d041603",
+     "token": "0e7cbd8486fe33c888fe4728d52da757",
+     "name": "2017年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2016,
+   "title": "2016 年法律硕士（法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2016-basis.pdf",
+   "id": "quark-law-legal-2016-basis",
+   "parts": [
+    {
+     "fid": "25728eecab40478ca7fc9bf930efb4f8",
+     "token": "6e8b8b98ee10ef648796b5f345bb77f9",
+     "name": "2016年全国硕士研究生招生考试法律硕士专业基础（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（法学）",
+   "subjectKey": "law-legal",
+   "year": 2016,
+   "title": "2016 年法律硕士（法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-legal/2016-comprehensive.pdf",
+   "id": "quark-law-legal-2016-comprehensive",
+   "parts": [
+    {
+     "fid": "adacb0f3b8324450830a83efa44b99f5",
+     "token": "ebb85e8bab2c4c7f6dc57012156317f1",
+     "name": "2016年全国硕士研究生招生考试法律硕士专业综合（法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2025,
+   "title": "2025 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2025-basis.pdf",
+   "id": "quark-law-illegal-2025-basis",
+   "parts": [
+    {
+     "fid": "0590527e88684c7db88ad8abd2ff8c81",
+     "token": "1ad35ac17222700831f22e09c9314cb1",
+     "name": "2025年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2025,
+   "title": "2025 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2025-comprehensive.pdf",
+   "id": "quark-law-illegal-2025-comprehensive",
+   "parts": [
+    {
+     "fid": "47d4e77fa52a4660b5ebca1b0c823630",
+     "token": "96bc46a09c455d03fccc35757fa09310",
+     "name": "2025年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2024,
+   "title": "2024 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2024-basis.pdf",
+   "id": "quark-law-illegal-2024-basis",
+   "parts": [
+    {
+     "fid": "d1e00ff7e170416198908c125334ff7c",
+     "token": "94081decdfde59d5bded6982cbca9d04",
+     "name": "2024年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2024,
+   "title": "2024 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2024-comprehensive.pdf",
+   "id": "quark-law-illegal-2024-comprehensive",
+   "parts": [
+    {
+     "fid": "14acc4f477064a80ac9964cb4750b32c",
+     "token": "580e054d3618b48d9c462242487cf0ea",
+     "name": "2024年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2023,
+   "title": "2023 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2023-basis.pdf",
+   "id": "quark-law-illegal-2023-basis",
+   "parts": [
+    {
+     "fid": "25989ce14d51480b9e5775bc6c5750bc",
+     "token": "b31e4da0b00b37671548c4b92eda562b",
+     "name": "2023年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2023,
+   "title": "2023 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2023-comprehensive.pdf",
+   "id": "quark-law-illegal-2023-comprehensive",
+   "parts": [
+    {
+     "fid": "5ed460e3b8964d42a554bef89a731a86",
+     "token": "8f3d52b6ee6b989d5d65abb8b0b0dd46",
+     "name": "2023年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2022,
+   "title": "2022 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2022-basis.pdf",
+   "id": "quark-law-illegal-2022-basis",
+   "parts": [
+    {
+     "fid": "154de38cc3d347288c47eabce72d79ba",
+     "token": "0c0076e78b4d06bb20e4184085ca41c2",
+     "name": "2022年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2022,
+   "title": "2022 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2022-comprehensive.pdf",
+   "id": "quark-law-illegal-2022-comprehensive",
+   "parts": [
+    {
+     "fid": "662e1ce7d85041d09c7e2b775a0b87f1",
+     "token": "44c015ccde6c7dc8ed100fbef3e5cd09",
+     "name": "2022年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2021,
+   "title": "2021 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2021-basis.pdf",
+   "id": "quark-law-illegal-2021-basis",
+   "parts": [
+    {
+     "fid": "28d1a1919506442aba204dcab14e5b0e",
+     "token": "28e83ca5603b7cbbafe4adcfe3af0db0",
+     "name": "2021年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2021,
+   "title": "2021 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2021-comprehensive.pdf",
+   "id": "quark-law-illegal-2021-comprehensive",
+   "parts": [
+    {
+     "fid": "242e7af0515940bdb37aef0485a76367",
+     "token": "82003f1f37b69c17e9b4671e9838c857",
+     "name": "2021年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2020,
+   "title": "2020 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2020-basis.pdf",
+   "id": "quark-law-illegal-2020-basis",
+   "parts": [
+    {
+     "fid": "e8e1f3c198a84e738b578ae52ad41238",
+     "token": "1bfcb920a384818782a251b40e1a934f",
+     "name": "2020年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2020,
+   "title": "2020 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2020-comprehensive.pdf",
+   "id": "quark-law-illegal-2020-comprehensive",
+   "parts": [
+    {
+     "fid": "5b99f8ce8fcb4b1c8e32ef1613397b0f",
+     "token": "39483defbcf4878e835de6a04e8b8903",
+     "name": "2020年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2019,
+   "title": "2019 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2019-basis.pdf",
+   "id": "quark-law-illegal-2019-basis",
+   "parts": [
+    {
+     "fid": "e8887bfafbf7411f84129e1e69188109",
+     "token": "59f67014f9807779e7d90d1cb7eb400a",
+     "name": "2019年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2019,
+   "title": "2019 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2019-comprehensive.pdf",
+   "id": "quark-law-illegal-2019-comprehensive",
+   "parts": [
+    {
+     "fid": "c230a0066cd243999e8e0f92cd5376f2",
+     "token": "8f62c999b0922a95e1de5092ddff38da",
+     "name": "2019年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2018,
+   "title": "2018 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2018-basis.pdf",
+   "id": "quark-law-illegal-2018-basis",
+   "parts": [
+    {
+     "fid": "cbced7d30d9f40f1b3469f3c87902820",
+     "token": "4c92297e5a1099ab549a4eccf05ed89e",
+     "name": "2018年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2018,
+   "title": "2018 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2018-comprehensive.pdf",
+   "id": "quark-law-illegal-2018-comprehensive",
+   "parts": [
+    {
+     "fid": "afebce75796c43d693c4fe540de12799",
+     "token": "983620fb96ebb3ae3849307631d03a11",
+     "name": "2018年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2017,
+   "title": "2017 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2017-basis.pdf",
+   "id": "quark-law-illegal-2017-basis",
+   "parts": [
+    {
+     "fid": "f1ee5f9719fb41bfa00ff29292b41ff7",
+     "token": "11dcabc521d1435c95bc7dc0de963d59",
+     "name": "2017年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2017,
+   "title": "2017 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2017-comprehensive.pdf",
+   "id": "quark-law-illegal-2017-comprehensive",
+   "parts": [
+    {
+     "fid": "469d01068909420884c0ca4eb9368dcd",
+     "token": "6159ce8eedbd4f6c89d28507711a5e14",
+     "name": "2017年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2016,
+   "title": "2016 年法律硕士（非法学）专业基础真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业基础（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2016-basis.pdf",
+   "id": "quark-law-illegal-2016-basis",
+   "parts": [
+    {
+     "fid": "e945a71029ce4c398d3eaee41342396c",
+     "token": "735726555b27908898c3c740c5e36a81",
+     "name": "2016年全国硕士研究生招生考试法律硕士专业基础（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "法硕（非法学）",
+   "subjectKey": "law-illegal",
+   "year": 2016,
+   "title": "2016 年法律硕士（非法学）专业综合真题及答案",
+   "description": "全国硕士研究生招生考试法律硕士专业综合（非法学）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/law-illegal/2016-comprehensive.pdf",
+   "id": "quark-law-illegal-2016-comprehensive",
+   "parts": [
+    {
+     "fid": "6e4600a37e6f44c7ba45ba3c6da34be8",
+     "token": "21054a050fd85a18acfaf664452447ea",
+     "name": "2016年全国硕士研究生招生考试法律硕士专业综合（非法学）及参考答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2025,
+   "title": "2025 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2025.pdf",
+   "id": "quark-education311-2025",
+   "parts": [
+    {
+     "name": "2025教育学基础综合311统考真题与答案解析.pdf",
+     "fid": "a0b8b34e86a64255a45d569727eab00b",
+     "token": "ec3b238003286fe1d4e9931bb793624d",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2024,
+   "title": "2024 年教育学基础综合311真题",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题",
+   "kind": "pdf",
+   "file": "/papers/education311/2024.pdf",
+   "id": "quark-education311-2024",
+   "parts": [
+    {
+     "fid": "2e215f33f47e4aceb7f00cc60e11bd43",
+     "token": "f30d852c47f1a91d78c91a17dfa28ca6",
+     "name": "2024教育学基础综合311统考真题.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2023,
+   "title": "2023 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2023.pdf",
+   "id": "quark-education311-2023",
+   "parts": [
+    {
+     "fid": "8f8d1a995ef34bf9b74460db488a8ddb",
+     "token": "f82da10eb90f78a6f6e9ab802c8c59a4",
+     "name": "2023年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "978a9dd9b7074925b51ede565dd486f2",
+     "token": "c7f131db258c27dc85adb1db18a36e15",
+     "name": "2023年教育学311真题答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2022,
+   "title": "2022 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2022.pdf",
+   "id": "quark-education311-2022",
+   "parts": [
+    {
+     "fid": "5a633e6a23d744f49f912ffe72fc5a7d",
+     "token": "29ff9082fbea1037bc7a46105f6b5efd",
+     "name": "2022年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "30d3433adcea455d9d225f8911cbba37",
+     "token": "d35584db17937e19b5bf7d9334234e18",
+     "name": "2022年311教育学答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2021,
+   "title": "2021 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2021.pdf",
+   "id": "quark-education311-2021",
+   "parts": [
+    {
+     "fid": "ce14b75bc8d848e4ba6b83b4efa25037",
+     "token": "3ecc5e4063f99c33b1100370f8b49e5a",
+     "name": "2021年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "32ac4f369a344542a02266d68cfb0541",
+     "token": "72b07da030066179d05062872a9c0f9e",
+     "name": "2021年311教育学答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2020,
+   "title": "2020 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2020.pdf",
+   "id": "quark-education311-2020",
+   "parts": [
+    {
+     "fid": "5339c3ed64f842dbaa385fb9261d506f",
+     "token": "ca5bba0a119b934ecf8f067111ca1fd8",
+     "name": "2020年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "e7e153fd1e404621bb1e2bc8421f7ae6",
+     "token": "e7c659fd5f122a02eb6c969acc8e674f",
+     "name": "2020年311教育学答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2019,
+   "title": "2019 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2019.pdf",
+   "id": "quark-education311-2019",
+   "parts": [
+    {
+     "fid": "d9afa751b63d468eaad91d9e3adaf6d3",
+     "token": "22c01e921069cbb361b656925407b628",
+     "name": "2019年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "7410bfe0b9fb46e4928ac7fa615388a5",
+     "token": "7baa7abbbd826c2053e2abaaf525a4e2",
+     "name": "2019年311教育学解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2018,
+   "title": "2018 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2018.pdf",
+   "id": "quark-education311-2018",
+   "parts": [
+    {
+     "fid": "0aac4db6fdc441d18208643c52cbc01b",
+     "token": "dcb396163d758891d2f1020ea8989b51",
+     "name": "2018年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "09c388a2dd4b4f3cbfa005aec7224590",
+     "token": "4a8044ae93aa3f282ece945b3c24ec6c",
+     "name": "2018年311教育学解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2017,
+   "title": "2017 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2017.pdf",
+   "id": "quark-education311-2017",
+   "parts": [
+    {
+     "fid": "8b1d03426c5a4800b5c12268d7856ea6",
+     "token": "31fc5d3143d8e03dd0f886aa03d14897",
+     "name": "2017年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "0dc31bb97e8541dfae6240f6f4fcb56c",
+     "token": "3b6d27d944f0bd83979ddea82541ef92",
+     "name": "2017年311教育学解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学311",
+   "subjectKey": "education311",
+   "year": 2016,
+   "title": "2016 年教育学311真题及答案解析",
+   "description": "全国硕士研究生招生考试教育学专业基础（311）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education311/2016.pdf",
+   "id": "quark-education311-2016",
+   "parts": [
+    {
+     "fid": "c3ce795e8a2143d1872274886996bb36",
+     "token": "ffe3f58b2ffacd785275e65ec757d950",
+     "name": "2016年教育学311真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "63dd1b09fc584c5eaa1ea58c0ec2b8b1",
+     "token": "171c6f06ec589d0566378cf6f1928c00",
+     "name": "2016年311教育学解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2025,
+   "title": "2025 年333教育综合真题及答案",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版），含参考答案",
+   "kind": "pdf",
+   "file": "/papers/education333/2025.pdf",
+   "id": "quark-education333-2025",
+   "parts": [
+    {
+     "fid": "d825cf62229a4d2bbdbc3d9f51bf822c",
+     "token": "dbb701c99f307ad7bb438e3232f337c6",
+     "name": "2025考研教育学333真题及参考答案【Lucky学姐版】.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2024,
+   "title": "2024 年333教育综合真题及答案解析",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版），含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/education333/2024.pdf",
+   "id": "quark-education333-2024",
+   "parts": [
+    {
+     "fid": "d0f5448fbb5a4c0296bb62d78caebffd",
+     "token": "1791a59ef4f3878da9fff03f84b0c5c3",
+     "name": "2024年333教育综合 真题.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "c11e35eadb7244a2bb8daf95ac02192e",
+     "token": "689c4bbb5aa1fb3b66d005e734be6ec3",
+     "name": "2024年333教育综合 答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2022,
+   "title": "2022 年各校333教育综合真题",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版）",
+   "kind": "pdf",
+   "file": "/papers/education333/2022.pdf",
+   "id": "quark-education333-2022",
+   "parts": [
+    {
+     "fid": "b3a9e550bdb14b928251e5c6dc827f56",
+     "token": "ccfcca157456989f2db7ab7a2e138623",
+     "name": "2022年教育综合333各校真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2021,
+   "title": "2021 年各校333教育综合真题",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版）",
+   "kind": "pdf",
+   "file": "/papers/education333/2021.pdf",
+   "id": "quark-education333-2021",
+   "parts": [
+    {
+     "fid": "0cbb05d7a63142708862e9b43bcb68ec",
+     "token": "6a64875bd50d33f240461af5757805fa",
+     "name": "2021年教育综合333真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2020,
+   "title": "2020 年各校333教育综合真题",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版）",
+   "kind": "pdf",
+   "file": "/papers/education333/2020.pdf",
+   "id": "quark-education333-2020",
+   "parts": [
+    {
+     "fid": "1183678153ef4ce19f6dabdc605b9ca0",
+     "token": "f534c49dfcea423203b04fe5ea9657dc",
+     "name": "2020年教育综合333各校真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2019,
+   "title": "2019 年各校333教育综合真题",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版）",
+   "kind": "pdf",
+   "file": "/papers/education333/2019.pdf",
+   "id": "quark-education333-2019",
+   "parts": [
+    {
+     "fid": "e1feb95f1e8e4029974faa5c0acacdbb",
+     "token": "3a8dd2be5bbcb48dda5655bd45d4840a",
+     "name": "2019年各校333真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2018,
+   "title": "2018 年各校333教育综合真题",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版）",
+   "kind": "pdf",
+   "file": "/papers/education333/2018.pdf",
+   "id": "quark-education333-2018",
+   "parts": [
+    {
+     "fid": "8d0e117029474610a3c0c5010e77d0a1",
+     "token": "f4c52faaee3c71bb402d26f28353e9fd",
+     "name": "2018年各校333真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2017,
+   "title": "2017 年各校333教育综合真题",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版）",
+   "kind": "pdf",
+   "file": "/papers/education333/2017.pdf",
+   "id": "quark-education333-2017",
+   "parts": [
+    {
+     "fid": "fe5800a2725d42719efba99db45e77b9",
+     "token": "a0313c8ccb5b214d61d09e7e9122754e",
+     "name": "2017年各校333真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "教育学333",
+   "subjectKey": "education333",
+   "year": 2016,
+   "title": "2016 年各校333教育综合真题",
+   "description": "各招生院校教育综合（333）自主命题真题（整理版）",
+   "kind": "pdf",
+   "file": "/papers/education333/2016.pdf",
+   "id": "quark-education333-2016",
+   "parts": [
+    {
+     "fid": "274817a5e89b4329b4a905357071f7d8",
+     "token": "14fa493ceceb4719ae4d5eb18eff035c",
+     "name": "2016年各校333真题 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2025,
+   "title": "2025 年心理学312真题及答案（回忆版）",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题（回忆版），含参考答案",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2025.pdf",
+   "id": "quark-psychology312-2025",
+   "parts": [
+    {
+     "name": "1.jpg",
+     "fid": "32a42e99f828427c927897da3908c152",
+     "token": "333e561a4291c5cf2e8e0a83f3ac1973",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "2.jpg",
+     "fid": "90bfac9f49ad49aa9b973824dc3af381",
+     "token": "29bbe7873cefe968b2226f817affa361",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "3.jpg",
+     "fid": "8b139bab7ae0484ca5dfdf98288ef457",
+     "token": "f9bdab6673cb46b9022b9d9e0076c6e3",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "4.jpg",
+     "fid": "66757cc80c1b46b2aad1474c4275e6be",
+     "token": "93a0d139609ade95d908654980dddd6b",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "5.jpg",
+     "fid": "25bfa36dfe71434d824b21bfbe69fe6b",
+     "token": "029ef53ebf76cbd1e0f416646950b1c3",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "6.jpg",
+     "fid": "0478fb53adc4471588c823d8fab79fe5",
+     "token": "eab39a7ce192e32c0cd0e4289d95208a",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "7.jpg",
+     "fid": "fafdbe4648514eca89861637de40216d",
+     "token": "01aa99a67dbf008d67c2ee0dc9153360",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "8.jpg",
+     "fid": "d0f5ee6c994148a4adba1daaf750f898",
+     "token": "aa18cd9d43767f7aa999ed06ef249db3",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    },
+    {
+     "name": "9.jpg",
+     "fid": "5bff8c7591d844fda7dd16f5c3a5fa95",
+     "token": "61eecd0fa0cddc8ba6aeb54a2a7333ba",
+     "kind": "image",
+     "parent": "f06f3f8e72d54972ae7531b44a0134e4"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2024,
+   "title": "2024 年心理学312真题及答案（回忆版）",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2024.pdf",
+   "id": "quark-psychology312-2024",
+   "parts": [
+    {
+     "fid": "c93f5538e28d479c9ed1b2a89aaaf5b2",
+     "token": "814080f51cce1d7ba659e5935c267dc4",
+     "name": "2024心理学312真题及答案(回忆版-后期免费更新正式版).pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2023,
+   "title": "2023 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2023.pdf",
+   "id": "quark-psychology312-2023",
+   "parts": [
+    {
+     "fid": "ad8a8c32860f4d74835a6d06f88f18f6",
+     "token": "35f76db7faa110d7201f0464af5e4c3b",
+     "name": "2023年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "b0769c54579545eaa3fc2396ed0189fb",
+     "token": "dc67f800da4e409e7d5e0313a62f4033",
+     "name": "2023年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2022,
+   "title": "2022 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2022.pdf",
+   "id": "quark-psychology312-2022",
+   "parts": [
+    {
+     "fid": "39e4759672104948878536b23efe1085",
+     "token": "cacc407bfb4fdf5d5116877c89b92dff",
+     "name": "2022年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "125507205cbe457daa03f2c13ec17fc5",
+     "token": "8d1315f6fd2345e432bf86f223e4990e",
+     "name": "2022年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2021,
+   "title": "2021 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2021.pdf",
+   "id": "quark-psychology312-2021",
+   "parts": [
+    {
+     "fid": "2cfce24b0ed34904b9bf9f058afbbf51",
+     "token": "b99f9dea30f8cb65f3ad1748d3443953",
+     "name": "2021年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "babe4e68eb2b4ac68735379fbd8a01b0",
+     "token": "a330160eb0e5e4e13a9e999d032149c6",
+     "name": "2021年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2020,
+   "title": "2020 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2020.pdf",
+   "id": "quark-psychology312-2020",
+   "parts": [
+    {
+     "fid": "d3194a4f8efd435f942f9f3876964f77",
+     "token": "9ad68c06143a39b4432d6c0bbd884e62",
+     "name": "2020年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "cbad774c08b94a6587efe0d2e5a77a83",
+     "token": "6f76a3eed4e66450c0abd7ccb620eaba",
+     "name": "2020年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2019,
+   "title": "2019 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2019.pdf",
+   "id": "quark-psychology312-2019",
+   "parts": [
+    {
+     "fid": "ebf656f17e644578b5f8f39da22977d4",
+     "token": "2a40504ef842ea8e60b838e5eac06b00",
+     "name": "2019年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "85a0b04b2d8f4959bb4ffa7acbff7645",
+     "token": "887fda456760c9db49c33ffe4937078a",
+     "name": "2019年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2018,
+   "title": "2018 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2018.pdf",
+   "id": "quark-psychology312-2018",
+   "parts": [
+    {
+     "fid": "b5e790465ae64f5d9ea33d20d9785bbd",
+     "token": "6fb3bfbe9f1694383a08d1348106291a",
+     "name": "2018年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "284b36511e734bd3ad083decd7af7344",
+     "token": "f90607dea107847285b0faf42b6480a9",
+     "name": "2018年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2017,
+   "title": "2017 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2017.pdf",
+   "id": "quark-psychology312-2017",
+   "parts": [
+    {
+     "fid": "443928a4430f4140b81054ea60dd2ace",
+     "token": "2b68e3a546add7ac8cb6e3c0509b8c7b",
+     "name": "2017年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "47bd6e1acc11496e90f8615403105ac2",
+     "token": "c8d1dfc5243b1b3bd614da0787274a14",
+     "name": "2017年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "心理学312",
+   "subjectKey": "psychology312",
+   "year": 2016,
+   "title": "2016 年心理学312真题及答案解析",
+   "description": "全国硕士研究生招生考试心理学专业基础（312）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/psychology312/2016.pdf",
+   "id": "quark-psychology312-2016",
+   "parts": [
+    {
+     "fid": "7b1f4f2d36d944fba2c53bd067e07bdd",
+     "token": "39b28b5b2d8b9b3d1d3c94a17e50f129",
+     "name": "2016年312心理学真题 题本.pdf",
+     "kind": "pdf"
+    },
+    {
+     "fid": "f9581cabaeab45c2bac4ea8267fec939",
+     "token": "53bd90a90689f79dbf8b4e3f3f03b070",
+     "name": "2016年312心理学真题 题解.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": true
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2025,
+   "title": "2025 年历史学313统考真题（回忆版）",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题（回忆版）",
+   "kind": "pdf",
+   "file": "/papers/history313/2025.pdf",
+   "id": "quark-history313-2025",
+   "parts": [
+    {
+     "name": "统考真题.png",
+     "fid": "9fe26f6812a146b2948a3f9cd51edcc5",
+     "token": "f07a7d9814f84c06bcc702c7e18d0c8f",
+     "kind": "image",
+     "parent": "686570420ed04db092be82889ff090c4"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2024,
+   "title": "2024 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2024.pdf",
+   "id": "quark-history313-2024",
+   "parts": [
+    {
+     "fid": "2cf9f67e50b84e23a1db6b2186d8b5e9",
+     "token": "2152b4cefcceb541a74039c2fe296148",
+     "name": "2024年历史学313统考真题及答案解析【待更新其他版本】.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2023,
+   "title": "2023 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2023.pdf",
+   "id": "quark-history313-2023",
+   "parts": [
+    {
+     "fid": "74c2dcc41ec04235b1dcd0de47729a18",
+     "token": "ef17f45f4a754a154d178e9145c00ec3",
+     "name": "2023年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2022,
+   "title": "2022 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2022.pdf",
+   "id": "quark-history313-2022",
+   "parts": [
+    {
+     "fid": "4409a329379a425e8284689b055ccf82",
+     "token": "41623e77f3269dadc14f8fa85c594b53",
+     "name": "2022年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2021,
+   "title": "2021 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2021.pdf",
+   "id": "quark-history313-2021",
+   "parts": [
+    {
+     "fid": "fda42fe298c0488f8b63ee2250b317e0",
+     "token": "82579c9b4175e1c48a128088567173ed",
+     "name": "2021年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2020,
+   "title": "2020 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2020.pdf",
+   "id": "quark-history313-2020",
+   "parts": [
+    {
+     "fid": "5fd5a8ae6a5748ab8f0468069b3dc935",
+     "token": "28e96fcc9f55f3843b92d94ad5ef7ce7",
+     "name": "2020年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2019,
+   "title": "2019 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2019.pdf",
+   "id": "quark-history313-2019",
+   "parts": [
+    {
+     "fid": "2a7b0ec4994d43bcb79ddf5b5a69352f",
+     "token": "65483cf20995261b2c2d3eb4635a0d14",
+     "name": "2019年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2018,
+   "title": "2018 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2018.pdf",
+   "id": "quark-history313-2018",
+   "parts": [
+    {
+     "fid": "53ed28bc4faf452998070443f60f86f4",
+     "token": "3a731ecbec03dc345b9086cd1333d746",
+     "name": "2018年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2017,
+   "title": "2017 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2017.pdf",
+   "id": "quark-history313-2017",
+   "parts": [
+    {
+     "fid": "d9a3b1b3df1a423fb61b089a32d71eea",
+     "token": "f180553139530021835f1b09872ef4c6",
+     "name": "2017年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "历史学313",
+   "subjectKey": "history313",
+   "year": 2016,
+   "title": "2016 年历史学313统考真题及答案解析",
+   "description": "全国硕士研究生招生考试历史学基础（313）试题，含参考答案与解析",
+   "kind": "pdf",
+   "file": "/papers/history313/2016.pdf",
+   "id": "quark-history313-2016",
+   "parts": [
+    {
+     "fid": "ff36007d13384424a50fa1890ea8b9f2",
+     "token": "8239d17c37346ab63ff22b7da63e3772",
+     "name": "2016年历史学313统考真题及答案解析.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2025,
+   "title": "2025 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2025.pdf",
+   "id": "quark-tcm307-2025",
+   "parts": [
+    {
+     "fid": "f4f0ae4b990f42faa1eb4de9c2c54d8b",
+     "token": "7ce4a1066b9ca396803fcacb932531ad",
+     "name": "2025年307中综真题及答案.pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2024,
+   "title": "2024 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2024.pdf",
+   "id": "quark-tcm307-2024",
+   "parts": [
+    {
+     "fid": "d149060cb66b4618be58468b364fe771",
+     "token": "150c3233ff1a33cf35ade78ab71e6e26",
+     "name": "2024年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2023,
+   "title": "2023 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2023.pdf",
+   "id": "quark-tcm307-2023",
+   "parts": [
+    {
+     "fid": "2a1bfa39031d41fd9470c5a48d868526",
+     "token": "c4779c517b056af4374e50b1793519dc",
+     "name": "2023年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2022,
+   "title": "2022 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2022.pdf",
+   "id": "quark-tcm307-2022",
+   "parts": [
+    {
+     "fid": "f78582840964420e9616cb0a42b80e44",
+     "token": "f75de309ceeca790daf8191ef3a3778e",
+     "name": "2022年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2021,
+   "title": "2021 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2021.pdf",
+   "id": "quark-tcm307-2021",
+   "parts": [
+    {
+     "fid": "c1ac1943869e4c2f8e5d77921e957f29",
+     "token": "25f8015d762716acfc70b81ed9cb1283",
+     "name": "2021年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2020,
+   "title": "2020 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2020.pdf",
+   "id": "quark-tcm307-2020",
+   "parts": [
+    {
+     "fid": "45b1bb614e4a4d2988bc0752a04b5e5a",
+     "token": "68bbb5f23b3f7a234a98ce1cf2d781e9",
+     "name": "2020年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2019,
+   "title": "2019 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2019.pdf",
+   "id": "quark-tcm307-2019",
+   "parts": [
+    {
+     "fid": "c62bb52a26b9462ca0f2e07cf6304232",
+     "token": "fcce616f32659e3450ead9a249841981",
+     "name": "2019年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2018,
+   "title": "2018 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2018.pdf",
+   "id": "quark-tcm307-2018",
+   "parts": [
+    {
+     "fid": "a73b380615514b6fbf4232fbd120b448",
+     "token": "85faf3e7f150e49f50d582c3c9c77c22",
+     "name": "2018年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2017,
+   "title": "2017 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2017.pdf",
+   "id": "quark-tcm307-2017",
+   "parts": [
+    {
+     "fid": "042b3f95690841b9a660b266dabcc9ff",
+     "token": "31c9768db95d3631b7c90d6c60fc1636",
+     "name": "2017年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  },
+  {
+   "subject": "中医综合307",
+   "subjectKey": "tcm307",
+   "year": 2016,
+   "title": "2016 年中医综合307真题及答案",
+   "description": "全国硕士研究生招生考试中医综合（307）试题，含参考答案",
+   "kind": "pdf",
+   "file": "/papers/tcm307/2016.pdf",
+   "id": "quark-tcm307-2016",
+   "parts": [
+    {
+     "fid": "c9777eafdb8540e4a2b3363c4593be42",
+     "token": "c2efd854b7bf4127e4245b5a4de0afbe",
+     "name": "2016年中医综合考研真题及答案 .pdf",
+     "kind": "pdf"
+    }
+   ],
+   "merge": false
+  }
+ ]
+}
