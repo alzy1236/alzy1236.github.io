@@ -92,13 +92,13 @@ PWA 安装需要 **HTTPS**（`localhost` 例外），所以手机安装前请先
 
 ### GitHub Pages 部署
 
-仓库已附带 `.github/workflows/deploy.yml`。因为应用使用根路径资源和 Service Worker，请把它部署为 **用户主页站点**（仓库名 `<你的 GitHub 用户名>.github.io`），这样站点地址是 `https://<用户名>.github.io/`：
+仓库已附带 `.github/workflows/deploy.yml`。因为应用使用根路径资源和 Service Worker，请把它部署为 **用户主页站点**（仓库名 `<你的 GitHub 用户名>.github.io`），这样站点地址是 `https://<用户名>.github.io/`。当前仓库已发布为 [alzy1236.github.io](https://alzy1236.github.io/)：
 
 1. 在 GitHub 创建名为 `<用户名>.github.io` 的仓库，把本仓库内容推送到 `main` 分支。
-2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**。
-3. 推送后等待 Actions 完成；首次部署会把 340MB 左右的静态资源上传到 Pages。
+2. 仓库 **Settings → Pages → Build and deployment → Source** 选择 **GitHub Actions**；工作流也会在构建前尝试通过 API 切换该来源。
+3. 推送后等待 Actions 完成；首次部署会构建并上传约 438MB 的静态资源到 Pages。
 4. 手机打开 `https://<用户名>.github.io/` 安装。
-5. 部署前确认仓库中没有超过 100MB 的单个文件（当前最大 PDF 约 82MB，压缩后已更小）。
+5. 部署前确认仓库中没有超过 100MB 的单个文件（当前压缩后最大 PDF 约 40MB）。
 
 如果要用普通项目仓库（`https://<用户名>.github.io/<仓库名>/`），需要先把应用内所有 `/papers`、`/content`、`/data`、`/sw.js` 路径改成带 base 的形式；当前版本没有做这一步。
 
@@ -261,4 +261,4 @@ npm run qa:practice # 启动锁/上传搜索编辑/通用答题卡/逐题刷题/
 3. 把逐题模式扩展到数学一、政治和更多 PDF（需要 OCR/题库源）。
 4. 从 PDF 提取题干、标签与全文搜索索引。
 5. 计时白噪音、番茄钟循环、系统通知与后台同步。
-6. 启用 GitHub Pages 的 GitHub Actions 来源并验证首次部署（见上方部署说明）。
+6. 持续维护 GitHub Pages 部署与内容更新。
