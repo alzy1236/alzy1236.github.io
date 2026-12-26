@@ -1,5 +1,5 @@
 /* 一战上岸 · 考研打卡 — offline app shell */
-const CACHE_NAME = 'kaoyan-daka-v10'
+const CACHE_NAME = 'kaoyan-daka-v11'
 const APP_SHELL = [
   '/',
   '/index.html',

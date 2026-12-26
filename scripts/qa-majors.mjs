@@ -49,6 +49,17 @@ if ((await page.locator('.paper-card').count()) !== 0) errors.push('collapsing p
 await publicCategory.click()
 await page.waitForTimeout(250)
 if ((await page.locator('.subject-toggle').count()) !== 0) errors.push('closing a category did not hide its subjects')
+const medicalCategory = page.locator('.category-toggle').filter({ hasText: '医学类' })
+await medicalCategory.click()
+await page.waitForTimeout(250)
+if ((await page.locator('.subject-toggle').count()) !== 3) errors.push('opening 医学类 did not show its 3 subjects')
+const nursingToggle = page.locator('.subject-toggle').filter({ hasText: '护理308' })
+await nursingToggle.click()
+await page.waitForTimeout(250)
+if ((await page.locator('.paper-card').count()) !== 5) errors.push('nursing308 should show 5 school papers')
+await nursingToggle.click()
+await medicalCategory.click()
+await page.waitForTimeout(250)
 const lawCategory = page.locator('.category-toggle').filter({ hasText: '法学类' })
 await lawCategory.click()
 await page.waitForTimeout(250)
@@ -62,6 +73,14 @@ if ((await page.locator('.paper-card').count()) !== 0) errors.push('collapsing l
 await lawCategory.click()
 await page.waitForTimeout(250)
 
+await goto('/reader/education333-2023')
+await page.locator('.pdf-page-count').waitFor({ timeout: 60000 })
+if (!(await page.locator('.pdf-page-count').innerText()).replace(/\s+/g, ' ').includes('/ 313')) {
+  errors.push('education333 2023 compilation did not load with 313 pages')
+}
+await page.screenshot({ path: path.join(out, '23-education333-2023.png') })
+
+await goto('/papers')
 await page.locator('.search-trigger').click()
 await page.locator('.paper-search-sheet').waitFor()
 if ((await page.locator('.paper-search-sheet .search-subject-group').count()) !== 6) {
