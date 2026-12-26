@@ -78,6 +78,7 @@ await page.locator('.pdf-page-count').waitFor({ timeout: 60000 })
 if (!(await page.locator('.pdf-page-count').innerText()).replace(/\s+/g, ' ').includes('/ 313')) {
   errors.push('education333 2023 compilation did not load with 313 pages')
 }
+if ((await page.locator('.reader-answer-banner').count()) !== 1) errors.push('education333 2023 question missing answer banner')
 await page.screenshot({ path: path.join(out, '23-education333-2023.png') })
 
 await goto('/papers')
@@ -189,6 +190,10 @@ await page.locator('.markdown-body').waitFor({ timeout: 20000 })
 const math2QuestionText = await page.locator('.markdown-body').innerText()
 if (!math2QuestionText.includes('22 题')) errors.push('math2 2026 question markdown did not load 22 questions')
 if (!math2QuestionText.includes('解答题')) errors.push('math2 2026 question markdown missing sections')
+if ((await page.locator('.reader-answer-banner').count()) !== 1) errors.push('math2 2026 question missing answer banner')
+await page.locator('.reader-answer-banner button').click()
+await page.waitForTimeout(600)
+if (!page.url().includes('#/reader/math2-2026')) errors.push('math2 answer banner did not navigate to the answer paper')
 
 await goto('/reader/med306-2024')
 await page.locator('.markdown-body').waitFor({ timeout: 15000 })

@@ -50,6 +50,13 @@ PAPERS = [
         [("2023教育学333真题汇编（试题册）.pdf", "7fd1b0ad64104c159b97384bc42abbc5", "110d592dabba09253820843706e155ab", "483d3afd0d4549e2b40b60d50ce22cd9")],
     ),
     (
+        "education333/2023-analysis.pdf",
+        [
+            ("2023教育学333真题汇编（解析册上）.pdf", "ee32022c4c264694bc6f40b8bfb3cad7", "cbe07c2927f7ff6f3032c30ace76d0b0", "483d3afd0d4549e2b40b60d50ce22cd9"),
+            ("2023教育学333真题汇编（解析册下）.pdf", "9882ff08900a44138462b13d6e33833c", "d19dbc7f7f6420513f981197f161be5b", "483d3afd0d4549e2b40b60d50ce22cd9"),
+        ],
+    ),
+    (
         "education311/2026.pdf",
         [("2026年311教育学真题.pdf", "22fb0af60a2e443a9d862c6ba391b957", "1b2a2e5447f9fab9f8df745c9126d254", "80eac8e97e954596be59f87f64942c46")],
     ),
@@ -104,6 +111,9 @@ for parent in sorted({parent for _, parts in PAPERS for _, _, _, parent in parts
 
 for relative, parts in PAPERS:
     destination = OUT / relative
+    if relative == "education333/2023-analysis.pdf" and (destination.parent / "2023-analysis-1.pdf").exists():
+        print("exists split 2023-analysis", flush=True)
+        continue
     if destination.exists() and destination.stat().st_size > 100:
         print("exists", relative, flush=True)
         continue

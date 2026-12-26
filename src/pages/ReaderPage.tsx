@@ -14,6 +14,7 @@ import {
   ChevronRight,
   ExternalLink,
   FileQuestion,
+  KeyRound,
   ListChecks,
   LoaderCircle,
   Minus,
@@ -126,6 +127,17 @@ export function ReaderPage() {
           <h1>{view.title}</h1>
         </div>
         <div className="reader-tools">
+          {builtin?.answerPaperId ? (
+            <button
+              type="button"
+              className="reader-tool"
+              onClick={() => navigate(`/reader/${builtin.answerPaperId}`)}
+              aria-label="查看答案"
+              title="查看答案"
+            >
+              <KeyRound size={18} strokeWidth={1.9} aria-hidden="true" />
+            </button>
+          ) : null}
           <button
             type="button"
             className="reader-tool"
@@ -164,6 +176,16 @@ export function ReaderPage() {
           )}
         </div>
       </header>
+
+      {builtin?.answerPaperId ? (
+        <div className="reader-answer-banner">
+          <KeyRound size={16} strokeWidth={1.9} aria-hidden="true" />
+          <span>这份试卷有参考答案</span>
+          <button type="button" onClick={() => navigate(`/reader/${builtin.answerPaperId}`)}>
+            查看答案
+          </button>
+        </div>
+      ) : null}
 
       {builtin?.kind === 'markdown' && builtin.file ? (
         <MarkdownReader

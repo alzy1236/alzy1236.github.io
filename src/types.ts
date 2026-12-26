@@ -112,6 +112,7 @@ export interface BuiltinPaper {
   title: string
   kind: 'pdf' | 'markdown'
   file?: string
+  answerPaperId?: string
   source: string
   sourceUrl: string
   description?: string

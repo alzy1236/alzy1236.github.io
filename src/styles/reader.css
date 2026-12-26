@@ -100,6 +100,29 @@
   background: rgba(36, 31, 63, 0.06);
 }
 
+.reader-answer-banner {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 18px;
+  color: #8c3a28;
+  font-size: 13px;
+  background: #fbefe9;
+  border-bottom: 1px solid #f0d8ce;
+}
+
+.reader-answer-banner span {
+  flex: 1 1 auto;
+}
+
+.reader-answer-banner button {
+  padding: 5px 0 5px 12px;
+  color: inherit;
+  font-weight: 700;
+  background: transparent;
+  border: none;
+}
+
 .reader-source-link.is-muted {
   color: var(--ink-faint);
   opacity: 0.55;
