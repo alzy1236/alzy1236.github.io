@@ -91,7 +91,7 @@ const medicineChip = await page.locator('.paper-search-sheet .filter-chip').filt
 const math2Chip = await page.locator('.paper-search-sheet .filter-chip').filter({ hasText: '数学二' }).innerText()
 if (!managementChip.includes('15')) errors.push(`management filter count missing: ${managementChip}`)
 if (!medicineChip.includes('15')) errors.push(`medicine filter count missing: ${medicineChip}`)
-if (!math2Chip.includes('12')) errors.push(`math2 split count missing: ${math2Chip}`)
+if (!math2Chip.includes('13')) errors.push(`math2 split count missing: ${math2Chip}`)
 await page.locator('.paper-search-sheet .filter-chip').filter({ hasText: '管理类199' }).click()
 await page.getByRole('button', { name: '搜索真题', exact: true }).click()
 await page.waitForTimeout(400)
@@ -149,7 +149,7 @@ await page.locator('.paper-search-sheet .filter-chip').filter({ hasText: '数学
 await page.getByRole('button', { name: '搜索真题', exact: true }).click()
 await page.waitForTimeout(400)
 const math2Cards = await page.locator('.paper-card').allInnerTexts()
-if (math2Cards.length !== 12) errors.push('math2 should show 12 single-year papers')
+if (math2Cards.length !== 13) errors.push('math2 should show 13 papers (12 year papers plus 2026 question bank)')
 if (!math2Cards.some((text) => text.includes('2015')) || !math2Cards.some((text) => text.includes('2019'))) {
   errors.push('math2 split should include 2015 and 2019')
 }
@@ -183,6 +183,12 @@ const math2FixedPageCount = (await page.locator('.pdf-page-count').innerText()).
 if (!math2FixedPageCount.includes('/ 14')) {
   errors.push('fixed math2 2021 reader has an unexpected page count')
 }
+
+await goto('/reader/math2-2026-questions')
+await page.locator('.markdown-body').waitFor({ timeout: 20000 })
+const math2QuestionText = await page.locator('.markdown-body').innerText()
+if (!math2QuestionText.includes('22 题')) errors.push('math2 2026 question markdown did not load 22 questions')
+if (!math2QuestionText.includes('解答题')) errors.push('math2 2026 question markdown missing sections')
 
 await goto('/reader/med306-2024')
 await page.locator('.markdown-body').waitFor({ timeout: 15000 })

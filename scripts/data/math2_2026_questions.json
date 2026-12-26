@@ -1,0 +1,988 @@
+[
+  {
+    "id": "2026-01",
+    "year": 2026,
+    "order": 1,
+    "section": "一",
+    "question_no": "1",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM01"
+    ],
+    "chapters": [
+      "函数、极限、连续"
+    ],
+    "primary_tag_id": "HM01-03",
+    "primary_tag": "无穷小比较与等价无穷小",
+    "tag_ids": [
+      "HM01-03",
+      "HM01-04"
+    ],
+    "tags": [
+      "无穷小比较与等价无穷小",
+      "泰勒公式求极限与展开"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "利用泰勒展开与等价无穷小条件求待定参数",
+    "content": "已知当x → 0 时， $a x ^ { 2 } + b x + \\arcsin x$ 与 $\\sqrt [ 3 ] { 1 + x ^ { 2 } } - 1$ 是等价无穷小，则（）(A) $a = \\frac { 1 } { 3 } , b = - 1$ (B) $a = \\frac { 1 } { 3 } , b = 1$ (C) $a = { \\frac { 2 } { 3 } } , b = - 1$ (D) $a = { \\frac { 2 } { 3 } } , b = 1$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      999,
+      1000
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-02",
+    "year": 2026,
+    "order": 2,
+    "section": "一",
+    "question_no": "2",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM06"
+    ],
+    "chapters": [
+      "常微分方程"
+    ],
+    "primary_tag_id": "HM06-03",
+    "primary_tag": "高阶常系数线性微分方程与解的结构",
+    "tag_ids": [
+      "HM06-03"
+    ],
+    "tags": [
+      "高阶常系数线性微分方程与解的结构"
+    ],
+    "is_multi_tag": false,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "二阶非齐次线性微分方程解的叠加原理与解的结构",
+    "content": "设 $y _ { 1 } ( x ) , y _ { 2 } ( x )$ 是某2阶非齐次线性微分方程的两个特解，若常数 $\\lambda , \\mu$ 使得 $2 \\lambda y _ { 1 } ( x ) + \\mu y _ { 2 } ( x )$ 是该方程的解， $\\lambda y _ { 1 } ( x ) - 2 \\mu y _ { 2 } ( x )$ 是该方程对应的齐次方程的解，则（）(A) $\\lambda = \\frac { 1 } { 5 } , \\mu = \\frac { 2 } { 5 }$ (B) $\\lambda = \\frac { 2 } { 5 } , \\mu = \\frac { 1 } { 5 }$ (C) $\\lambda = \\frac { 1 } { 4 } , \\mu = \\frac { 1 } { 2 }$ (D) $\\lambda = \\frac { 1 } { 2 } , \\mu = \\frac { 1 } { 4 }$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1001,
+      1002
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-03",
+    "year": 2026,
+    "order": 3,
+    "section": "一",
+    "question_no": "3",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM04"
+    ],
+    "chapters": [
+      "多元函数微分学"
+    ],
+    "primary_tag_id": "HM04-03",
+    "primary_tag": "多元隐函数求偏导",
+    "tag_ids": [
+      "HM04-03"
+    ],
+    "tags": [
+      "多元隐函数求偏导"
+    ],
+    "is_multi_tag": false,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "二元隐函数求一阶偏导数并化简偏导数线性关系",
+    "content": "设函数 $z = z ( x , y )$ 由方程 $x - a z = { \\mathsf { e } } ^ { y + a z }$ (a是非零常数)确定，则（）(A) $\\frac { \\partial z } { \\partial x } - \\frac { \\partial z } { \\partial y } = \\frac { 1 } { a }$ (B) $\\frac { \\partial z } { \\partial x } + \\frac { \\partial z } { \\partial y } = \\frac { 1 } { a }$ (C) ${ \\frac { \\partial z } { \\partial x } } - { \\frac { \\partial z } { \\partial y } } = - { \\frac { 1 } { a } }$ (D) ${ \\frac { \\partial z } { \\partial x } } + { \\frac { \\partial z } { \\partial y } } = - { \\frac { 1 } { a } }$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1003,
+      1004
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-04",
+    "year": 2026,
+    "order": 4,
+    "section": "一",
+    "question_no": "4",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM03"
+    ],
+    "chapters": [
+      "一元函数积分学"
+    ],
+    "primary_tag_id": "HM03-10",
+    "primary_tag": "定积分物理应用",
+    "tag_ids": [
+      "HM03-10"
+    ],
+    "tags": [
+      "定积分物理应用"
+    ],
+    "is_multi_tag": false,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "定积分物理应用——利用对称性与元素法求细直棒对质点的万有引力",
+    "content": "设线密度为1的细直棒的两个端点分别位于点(-1,0)和点(1,0)处，质量为m的质点位于点(0,1)处，G为引力常量，则该细直棒对该质点的引力大小为（）(A) $\\int _ { 0 } ^ { 1 } \\frac { 2 G m x } { { ( x ^ { 2 } + 1 ) } ^ { \\frac { 1 } { 2 } } } d x$ (B) $\\int _ { 0 } ^ { 1 } \\frac { 2 G m } { ( x ^ { 2 } + 1 ) ^ { \\frac { 1 } { 2 } } } d x$ (C) $\\int _ { 0 } ^ { 1 } \\frac { 2 G m x } { ( x ^ { 2 } + 1 ) ^ { \\frac { 3 } { 2 } } } d x$ (D) $\\int _ { 0 } ^ { 1 } \\frac { 2 G m } { ( x ^ { 2 } + 1 ) ^ { \\frac { 3 } { 2 } } } d x$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1005,
+      1006
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-05",
+    "year": 2026,
+    "order": 5,
+    "section": "一",
+    "question_no": "5",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM02"
+    ],
+    "chapters": [
+      "一元函数微分学"
+    ],
+    "primary_tag_id": "HM02-10",
+    "primary_tag": "曲线凹凸性与拐点",
+    "tag_ids": [
+      "HM02-10",
+      "HM02-09",
+      "HM02-08"
+    ],
+    "tags": [
+      "曲线凹凸性与拐点",
+      "函数极值与最值",
+      "函数单调性与不等式证明"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "极值点与单调性的关系及凹函数割线斜率单调性命题辨析",
+    "content": "设函数 $f(x)$ 在区间 $[-1, 1]$ 上有定义，则（）\n(A) 当 $f(x)$ 在 $(-1, 0)$ 单调递减，在 $(0, 1)$ 单调递增时，$f(0)$ 是极小值.\n(B) 当 $f(0)$ 是极小值时，$f(x)$ 在 $(-1, 0)$ 单调递减，在 $(0, 1)$ 单调递增.\n(C) 当 $f(x)$ 的图形在 $[-1, 1]$ 是凹的时，$\\frac{f(x) - f(1)}{x - 1}$ 在 $[-1, 1)$ 单调递增.\n(D) 当 $\\frac{f(x) - f(1)}{x - 1}$ 在 $[-1, 1)$ 单调递增时，$f(x)$ 的图形在 $[-1, 1]$ 是凹的.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1007,
+      1008
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-06",
+    "year": 2026,
+    "order": 6,
+    "section": "一",
+    "question_no": "6",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM02",
+      "HM03"
+    ],
+    "chapters": [
+      "一元函数微分学",
+      "一元函数积分学"
+    ],
+    "primary_tag_id": "HM02-02",
+    "primary_tag": "导数与微分的计算",
+    "tag_ids": [
+      "HM02-02",
+      "HM03-03"
+    ],
+    "tags": [
+      "导数与微分的计算",
+      "变限积分函数"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": true,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "变限积分求导与反函数求导法则的综合计算",
+    "content": "已知函数 $f ( x ) = \\int _ { 1 } ^ { x ^ { 3 } } \\frac { e ^ { t } } { 1 + t ^ { 2 } } d t$ ，f的反函数为g，则（）(A) $g ( 0 ) = 1 , g ^ { \\prime } ( 0 ) = \\frac { 3 } { 2 } e \\qquad $ (B) $g ( 0 ) = 1 , g ^ { \\prime } ( 0 ) = \\frac { 2 } { 3 e }$ (C) $g ( 1 ) = 0 , g ^ { \\prime } ( 1 ) = \\frac { 3 } { 2 } e$ (D) $g ( 1 ) = 0 , g ^ { \\prime } ( 1 ) = \\frac { 2 } { 3 e }$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1009,
+      1010
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-07",
+    "year": 2026,
+    "order": 7,
+    "section": "一",
+    "question_no": "7",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM05"
+    ],
+    "chapters": [
+      "二重积分"
+    ],
+    "primary_tag_id": "HM05-01",
+    "primary_tag": "二重积分的概念、性质与对称性",
+    "tag_ids": [
+      "HM05-01"
+    ],
+    "tags": [
+      "二重积分的概念、性质与对称性"
+    ],
+    "is_multi_tag": false,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "利用轮换对称性与二重积分定义（二重和式极限）转化二重积分",
+    "content": "设函数 $f(x, y)$ 在区域 $D = \\{(x, y) \\mid 0 \\leqslant x \\leqslant y \\leqslant 1\\}$ 上连续，且 $f(x, y) = f(y, x)$，则 $\\iint_D f(x, y)\\,\\mathrm{d}x\\mathrm{d}y =$（）\n(A) $2\\lim_{n \\to \\infty} \\sum_{i=1}^n \\sum_{j=n+1-i}^n f\\left(\\frac{i}{n}, \\frac{j}{n}\\right)\\frac{1}{n^2}$.\n(B) $\\frac{1}{2}\\lim_{n \\to \\infty} \\sum_{i=1}^n \\sum_{j=1}^n f\\left(\\frac{i}{n}, \\frac{j}{n}\\right)\\frac{1}{n^2}$.\n(C) $2\\lim_{n \\to \\infty} \\sum_{i=1}^{2n} \\sum_{j=1}^{2n+1-i} f\\left(\\frac{i}{2n}, \\frac{j}{2n}\\right)\\frac{1}{n^2}$.\n(D) $\\frac{1}{2}\\lim_{n \\to \\infty} \\sum_{i=1}^{2n} \\sum_{j=1}^i f\\left(\\frac{i}{2n}, \\frac{j}{2n}\\right)\\frac{1}{n^2}$.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1011,
+      1012
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-08",
+    "year": 2026,
+    "order": 8,
+    "section": "一",
+    "question_no": "8",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "线性代数",
+    "subject_id": "LA",
+    "chapter_ids": [
+      "LA02"
+    ],
+    "chapters": [
+      "矩阵"
+    ],
+    "primary_tag_id": "LA02-04",
+    "primary_tag": "初等变换、初等矩阵与等价矩阵",
+    "tag_ids": [
+      "LA02-04",
+      "LA02-02",
+      "LA02-03"
+    ],
+    "tags": [
+      "初等变换、初等矩阵与等价矩阵",
+      "逆矩阵与矩阵方程",
+      "伴随矩阵"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "置换矩阵（初等矩阵乘积）的逆矩阵与伴随矩阵性质辨析",
+    "content": "单位矩阵经若干次互换两行得到的矩阵称为置换矩阵. 设 $A$ 为 $n$ 阶置换矩阵，$A^*$ 为 $A$ 的伴随矩阵，则（）\n(A) $A^*$ 为置换矩阵. (B) $A^{-1}$ 为置换矩阵. (C) $A^{-1} = A^*$. (D) $A^{-1} = -A^*$.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1013,
+      1014
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-09",
+    "year": 2026,
+    "order": 9,
+    "section": "一",
+    "question_no": "9",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "线性代数",
+    "subject_id": "LA",
+    "chapter_ids": [
+      "LA02",
+      "LA04",
+      "LA03"
+    ],
+    "chapters": [
+      "矩阵",
+      "线性方程组",
+      "向量"
+    ],
+    "primary_tag_id": "LA02-02",
+    "primary_tag": "逆矩阵与矩阵方程",
+    "tag_ids": [
+      "LA02-02",
+      "LA04-02",
+      "LA03-02"
+    ],
+    "tags": [
+      "逆矩阵与矩阵方程",
+      "非齐次线性方程组解的判定与通解",
+      "向量组的线性表示与等价"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": true,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "由矩阵方程AB=C有解的条件（列线性表示与行关系）确定参数",
+    "content": "设矩阵 $A = \\begin{pmatrix} 1 & 0 & 1 \\\\ 0 & 0 & 1 \\\\ 1 & 1 & 3 \\\\ 1 & 1 & 1 \\end{pmatrix}$，$C = \\begin{pmatrix} 2 & 0 \\\\ 1 & 1 \\\\ 1 & 1 \\\\ a & b \\end{pmatrix}$. 若存在矩阵 $B$ 满足 $AB = C$，则（）\n(A) $a = -1,\\ b = -1$. (B) $a = 2,\\ b = 2$. (C) $a = -1,\\ b = 2$. (D) $a = 2,\\ b = -1$.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1015,
+      1016
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-10",
+    "year": 2026,
+    "order": 10,
+    "section": "一",
+    "question_no": "10",
+    "question_type": "选择题",
+    "score": 5,
+    "subject": "线性代数",
+    "subject_id": "LA",
+    "chapter_ids": [
+      "LA05",
+      "LA02"
+    ],
+    "chapters": [
+      "特征值与特征向量",
+      "矩阵"
+    ],
+    "primary_tag_id": "LA05-01",
+    "primary_tag": "特征值与特征向量的计算及性质",
+    "tag_ids": [
+      "LA05-01",
+      "LA02-01",
+      "LA02-05"
+    ],
+    "tags": [
+      "特征值与特征向量的计算及性质",
+      "矩阵运算、迹与高次幂",
+      "矩阵的秩"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": true,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "由幂零矩阵(A-B)^2=0推出特征值、秩及线性无关特征向量个数",
+    "content": "设 3 阶矩阵 $A, B$ 满足 $AB + BA = A^2 + B^2$，且 $A \\neq B$，则下列结论错误的是（）\n(A) $(A - B)^3 = O$. (B) $A - B$ 只有零特征值.\n(C) $A, B$ 不能都是对角矩阵. (D) $A - B$ 只有一个线性无关的特征向量.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1017,
+      1018
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-11",
+    "year": 2026,
+    "order": 11,
+    "section": "二",
+    "question_no": "11",
+    "question_type": "填空题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM03"
+    ],
+    "chapters": [
+      "一元函数积分学"
+    ],
+    "primary_tag_id": "HM03-06",
+    "primary_tag": "反常积分的计算与敛散性",
+    "tag_ids": [
+      "HM03-06"
+    ],
+    "tags": [
+      "反常积分的计算与敛散性"
+    ],
+    "is_multi_tag": false,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "混合反常积分在零点与无穷远处的敛散性判别",
+    "content": "设 $p$ 为常数，若反常积分 $\\int_0^{+\\infty} \\frac{\\arctan x}{x^p(x + 1)}\\,\\mathrm{d}x$ 收敛，则 $p$ 的取值范围是 ____.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1021,
+      1022
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-12",
+    "year": 2026,
+    "order": 12,
+    "section": "二",
+    "question_no": "12",
+    "question_type": "填空题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM01"
+    ],
+    "chapters": [
+      "函数、极限、连续"
+    ],
+    "primary_tag_id": "HM01-02",
+    "primary_tag": "函数极限的计算",
+    "tag_ids": [
+      "HM01-02",
+      "HM01-04"
+    ],
+    "tags": [
+      "函数极限的计算",
+      "泰勒公式求极限与展开"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "通分结合泰勒公式计算∞-∞型未定式函数极限",
+    "content": "设 $\\operatorname* { l i m } _ { x \\to 0 } \\left( { \\frac { 1 } { x } } - { \\frac { \\ln \\left( 1 + x \\right) } { x \\sin x } } \\right) =$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1023,
+      1024
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-13",
+    "year": 2026,
+    "order": 13,
+    "section": "二",
+    "question_no": "13",
+    "question_type": "填空题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM02"
+    ],
+    "chapters": [
+      "一元函数微分学"
+    ],
+    "primary_tag_id": "HM02-12",
+    "primary_tag": "曲率、曲率半径与曲率圆",
+    "tag_ids": [
+      "HM02-12",
+      "HM02-03"
+    ],
+    "tags": [
+      "曲率、曲率半径与曲率圆",
+      "隐函数与参数方程求导"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "隐函数求一阶、二阶导数并计算曲线在给定点处的曲率半径",
+    "content": "设曲线 $x ^ { 2 } + 2 { \\sqrt { 3 } } x y + y ^ { 2 } = 1$ 在点(0,1)处的曲率半径为",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1025,
+      1026
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-14",
+    "year": 2026,
+    "order": 14,
+    "section": "二",
+    "question_no": "14",
+    "question_type": "填空题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM04"
+    ],
+    "chapters": [
+      "多元函数微分学"
+    ],
+    "primary_tag_id": "HM04-02",
+    "primary_tag": "多元复合函数求偏导",
+    "tag_ids": [
+      "HM04-02",
+      "HM04-01"
+    ],
+    "tags": [
+      "多元复合函数求偏导",
+      "多元函数极限、连续、偏导数与全微分"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "由全微分确定偏导数值并利用多元复合函数链式法则求导",
+    "content": "已知函数 f(x, y) 可微，且 $d f ( 0 , 0 ) = \\pi d x + 3 d y$ ，记 $g ( x ) = f ( \\ln x , \\sin \\pi x )$ ，则 $g ^ { \\prime } ( 1 ) =$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1027,
+      1028
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-15",
+    "year": 2026,
+    "order": 15,
+    "section": "二",
+    "question_no": "15",
+    "question_type": "填空题",
+    "score": 5,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM03"
+    ],
+    "chapters": [
+      "一元函数积分学"
+    ],
+    "primary_tag_id": "HM03-09",
+    "primary_tag": "定积分几何应用——弧长、形心与平均值",
+    "tag_ids": [
+      "HM03-09",
+      "HM03-05"
+    ],
+    "tags": [
+      "定积分几何应用——弧长、形心与平均值",
+      "定积分的计算"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "结合分部积分法计算函数在闭区间上的平均值",
+    "content": "函数 $f { \\big ( } x { \\big ) } = \\ln { \\big ( } 2 + x { \\big ) }$ 在区间[0,2]上的平均值为",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1029,
+      1030
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-16",
+    "year": 2026,
+    "order": 16,
+    "section": "二",
+    "question_no": "16",
+    "question_type": "填空题",
+    "score": 5,
+    "subject": "线性代数",
+    "subject_id": "LA",
+    "chapter_ids": [
+      "LA06",
+      "LA02"
+    ],
+    "chapters": [
+      "二次型",
+      "矩阵"
+    ],
+    "primary_tag_id": "LA06-01",
+    "primary_tag": "二次型的标准形与规范形",
+    "tag_ids": [
+      "LA06-01",
+      "LA02-05"
+    ],
+    "tags": [
+      "二次型的标准形与规范形",
+      "矩阵的秩"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": true,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "由二次型规范形确定秩r(AA^T)=r(A)=1并求矩阵参数",
+    "content": "设矩阵 $\\scriptstyle A = \\left( { \\begin{array} { c c c } { 1 } & { b } & { - 1 } \\\\ { a + 2 } & { 3 } & { - 3 a } \\end{array} } \\right)$ ，若二次型 $x ^ { T } \\left( A A ^ { T } \\right) x$ 的规范形为 $y _ { 1 } ^ { 2 }$ ，则$a + b =$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1031,
+      1032
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-17",
+    "year": 2026,
+    "order": 17,
+    "section": "三",
+    "question_no": "17",
+    "question_type": "解答题",
+    "score": 10,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM05"
+    ],
+    "chapters": [
+      "二重积分"
+    ],
+    "primary_tag_id": "HM05-03",
+    "primary_tag": "二重积分的极坐标与变量代换",
+    "tag_ids": [
+      "HM05-03"
+    ],
+    "tags": [
+      "二重积分的极坐标与变量代换"
+    ],
+    "is_multi_tag": false,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "将直角坐标累次积分转化为极坐标计算二重积分",
+    "content": "计算 $I = \\int _ { - 1 } ^ { 1 } d x \\int _ { | x | } ^ { \\sqrt { 2 - x ^ { 2 } } } y \\sin \\sqrt { x ^ { 2 } + y ^ { 2 } } d y$",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1035,
+      1038
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-18",
+    "year": 2026,
+    "order": 18,
+    "section": "三",
+    "question_no": "18",
+    "question_type": "解答题",
+    "score": 12,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM03",
+      "HM02",
+      "HM01"
+    ],
+    "chapters": [
+      "一元函数积分学",
+      "一元函数微分学",
+      "函数、极限、连续"
+    ],
+    "primary_tag_id": "HM03-03",
+    "primary_tag": "变限积分函数",
+    "tag_ids": [
+      "HM03-03",
+      "HM02-01",
+      "HM01-06"
+    ],
+    "tags": [
+      "变限积分函数",
+      "导数与微分的定义及可导性",
+      "函数连续性与间断点"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": true,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "换元去参求含参变限积分导数并利用导数定义与极限判别导函数在原点连续性",
+    "content": "已知函数g(x)连续， $f { \\bigl ( } x { \\bigr ) } = \\int _ { 0 } ^ { x ^ { 2 } } g ( x t ) d t$ ，求 $f ^ { \\prime } ( x )$ 的表达式，并判断 f'(x)在 x = 0处的连续性.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1039,
+      1042
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-19",
+    "year": 2026,
+    "order": 19,
+    "section": "三",
+    "question_no": "19",
+    "question_type": "解答题",
+    "score": 12,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM04"
+    ],
+    "chapters": [
+      "多元函数微分学"
+    ],
+    "primary_tag_id": "HM04-04",
+    "primary_tag": "多元函数无条件极值",
+    "tag_ids": [
+      "HM04-04"
+    ],
+    "tags": [
+      "多元函数无条件极值"
+    ],
+    "is_multi_tag": false,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "求解二元函数的驻点与无条件极值",
+    "content": "求函数 $f \\left( x , y \\right) = \\left( 2 x ^ { 2 } - y ^ { 2 } \\right) e ^ { x }$ 的极值.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1043,
+      1046
+    ],
+    "ocr_repaired": false
+  },
+  {
+    "id": "2026-20",
+    "year": 2026,
+    "order": 20,
+    "section": "三",
+    "question_no": "20",
+    "question_type": "解答题",
+    "score": 12,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM03",
+      "HM02"
+    ],
+    "chapters": [
+      "一元函数积分学",
+      "一元函数微分学"
+    ],
+    "primary_tag_id": "HM03-08",
+    "primary_tag": "定积分几何应用——旋转体体积与侧面积",
+    "tag_ids": [
+      "HM03-08",
+      "HM02-10",
+      "HM03-06"
+    ],
+    "tags": [
+      "定积分几何应用——旋转体体积与侧面积",
+      "曲线凹凸性与拐点",
+      "反常积分的计算与敛散性"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": true,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "先求曲线拐点再结合反常积分计算无界区域绕x轴的旋转体体积",
+    "content": "已知 $M(x_0, y_0)$ 是曲线 $y = \\frac{1}{1 + x^2}\\ (x \\geqslant 0)$ 的拐点，$O$ 为坐标原点，记 $D$ 是第一象限中以曲线 $y = \\frac{1}{1 + x^2}\\ (x \\geqslant x_0)$、线段 $OM$ 及 $x$ 轴正半轴为边界的无界区域，求 $D$ 绕 $x$ 轴旋转所成旋转体的体积.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1047,
+      1050
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-21",
+    "year": 2026,
+    "order": 21,
+    "section": "三",
+    "question_no": "21",
+    "question_type": "解答题",
+    "score": 12,
+    "subject": "高等数学",
+    "subject_id": "HM",
+    "chapter_ids": [
+      "HM06"
+    ],
+    "chapters": [
+      "常微分方程"
+    ],
+    "primary_tag_id": "HM06-02",
+    "primary_tag": "可降阶的高阶微分方程",
+    "tag_ids": [
+      "HM06-02",
+      "HM06-01"
+    ],
+    "tags": [
+      "可降阶的高阶微分方程",
+      "一阶微分方程求解"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": false,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "缺y型二阶可降阶微分方程降阶为伯努利方程求解初值问题",
+    "content": "求微分方程 $x^2 y'' - 2x y' - (y')^2 = 0\\ (x > 2)$ 满足条件 $\\left.y\\right|_{x=3} = \\frac{1}{2},\\ \\left.y'\\right|_{x=3} = -9$ 的解.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1051,
+      1054
+    ],
+    "ocr_repaired": true
+  },
+  {
+    "id": "2026-22",
+    "year": 2026,
+    "order": 22,
+    "section": "三",
+    "question_no": "22",
+    "question_type": "解答题",
+    "score": 12,
+    "subject": "线性代数",
+    "subject_id": "LA",
+    "chapter_ids": [
+      "LA03",
+      "LA02"
+    ],
+    "chapters": [
+      "向量",
+      "矩阵"
+    ],
+    "primary_tag_id": "LA03-03",
+    "primary_tag": "向量组的秩、极大无关组与正交化",
+    "tag_ids": [
+      "LA03-03",
+      "LA02-01",
+      "LA03-02"
+    ],
+    "tags": [
+      "向量组的秩、极大无关组与正交化",
+      "矩阵运算、迹与高次幂",
+      "向量组的线性表示与等价"
+    ],
+    "is_multi_tag": true,
+    "is_cross_chapter": true,
+    "is_cross_subject": false,
+    "out_of_syllabus": false,
+    "ocr_issue": false,
+    "note": "证明向量组极大线性无关组、求满秩分解A=GH并计算矩阵高次幂",
+    "content": "已知向量组 $\\boldsymbol{\\alpha}_1 = \\begin{pmatrix} 1 \\\\ 0 \\\\ -1 \\\\ -1 \\end{pmatrix},\\ \\boldsymbol{\\alpha}_2 = \\begin{pmatrix} 1 \\\\ -1 \\\\ 0 \\\\ -2 \\end{pmatrix},\\ \\boldsymbol{\\alpha}_3 = \\begin{pmatrix} 0 \\\\ -1 \\\\ 1 \\\\ -1 \\end{pmatrix},\\ \\boldsymbol{\\alpha}_4 = \\begin{pmatrix} 0 \\\\ 1 \\\\ -1 \\\\ 1 \\end{pmatrix}$，记 $A = (\\boldsymbol{\\alpha}_1, \\boldsymbol{\\alpha}_2, \\boldsymbol{\\alpha}_3, \\boldsymbol{\\alpha}_4)$，$G = (\\boldsymbol{\\alpha}_1, \\boldsymbol{\\alpha}_2)$.\n\n（1）证明：$\\boldsymbol{\\alpha}_1, \\boldsymbol{\\alpha}_2$ 是 $\\boldsymbol{\\alpha}_1, \\boldsymbol{\\alpha}_2, \\boldsymbol{\\alpha}_3, \\boldsymbol{\\alpha}_4$ 的极大线性无关组；\n\n（2）求矩阵 $H$ 使得 $A = GH$，并求 $A^{10}$.",
+    "answer": "",
+    "analysis": "",
+    "has_image": false,
+    "images": [],
+    "source_file": "MinerU_markdown_ilovepdf_merged_2132100635980812288.md",
+    "source_lines": [
+      1055,
+      1067
+    ],
+    "ocr_repaired": true
+  }
+]
